@@ -2,8 +2,8 @@
 
 Full-stack developer focused on privacy-first, scalable software. Built products with 200k+ downloads and shipped from prototype to production.
 
-**Languages:** PHP, JavaScript, Python, Node.js, Bash, C, C++, C#, Java  
-**Web/Frameworks:** HTML, CSS, jQuery, React, Symfony, Mezzio (PHP), Express.js, Ecotone (CQRS)  
+**Languages:** PHP, JavaScript, Python, Node.js, Bash, C, C++, C#, Java, Rust  
+**Web/Frameworks:** HTML, CSS, jQuery, React, Symfony, Mezzio (PHP), Express.js, Ecotone (CQRS), Flutter  
 **Datastores & Caches:** PostgreSQL, MySQL/MariaDB, MongoDB, Redis, EventStoreDB, Microsoft SQL Server  
 **Cloud & Infra:** Docker, Docker Compose, Kubernetes (AKS, Minikube), Helm, Azure, AWS (SNS/SQS, EventBridge), gRPC, Terraform  
 **CI/CD & Testing:** Git, GitHub Actions (CI/CD), PHPUnit, pytest, Karate  
