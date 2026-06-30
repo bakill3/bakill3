@@ -8,9 +8,13 @@ One of my products reached **200k+ downloads**.
 
 ## Core stack
 **Backend:** PHP (Symfony, Mezzio), Node.js (Express), Python, Rust · EDA/CQRS (Ecotone) · gRPC
+
 **Frontend & Mobile:** React, Flutter, Kotlin, Swift
+
 **Data:** PostgreSQL, MySQL/MariaDB, MongoDB, Redis, EventStoreDB, Supabase
+
 **Cloud & DevOps:** Docker, Kubernetes (AKS), Helm, Azure, AWS, Terraform, GitHub Actions
+
 **Also:** C/C++, C#, Java · Datadog · local LLMs (llama.cpp, Ollama)
 
 <details>
