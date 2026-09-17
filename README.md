@@ -1,10 +1,9 @@
 # Hi 👋 I'm Gabriel Brandão
 
-Full-stack engineer and indie developer who ships products end-to-end, from
-event-driven backends and cloud infrastructure to web, mobile, and production releases.
+Full-stack engineer who ships products end to end: event-driven backends and cloud
+infrastructure, through to web, mobile and production releases.
 
-I've built and shipped products across iOS, Android, web and browser extensions,
-with one product reaching **200k+ downloads**.
+I've shipped products on iOS, Android, web and Chrome, one of them reaching **200k+ downloads**.
 
 🌐 [Website](https://bakill3.github.io) ·
 [LinkedIn](https://www.linkedin.com/in/gabriel-brandao-2000-pt/) ·
@@ -12,49 +11,50 @@ with one product reaching **200k+ downloads**.
 
 ## What I work with
 
-**Backend:** PHP (Symfony, Mezzio), Node.js (Express), Python, Rust · EDA/CQRS · gRPC
+**Backend:** PHP (Symfony, Mezzio) · Node.js (Express) · Python · Rust · Event-driven architecture / CQRS · gRPC
 
-**Frontend & Mobile:** React, Flutter, Kotlin, Swift
+**Frontend & Mobile:** React · Flutter · Swift · Kotlin
 
-**Data:** PostgreSQL, MySQL/MariaDB, MongoDB, Redis, EventStoreDB, Supabase
+**Data:** PostgreSQL · MySQL/MariaDB · MongoDB · Redis · EventStoreDB · Supabase
 
-**Cloud & DevOps:** Docker, Kubernetes (AKS), Helm, Azure, AWS, Terraform, GitHub Actions
+**Cloud & DevOps:** Docker · Kubernetes (AKS) · Helm · Terraform · Azure · AWS · GitHub Actions · Codemagic
 
-**Also:** C/C++, C#, Java · Datadog · local LLMs (llama.cpp, Ollama)
+**AI:** local LLMs (llama.cpp, Ollama) · on-device analysis
 
-<details>
-  <summary>More tools & technologies</summary>
+**Also:** Datadog · C/C++ · C# · Java
 
-Raspberry Pi, Arduino, .NET, XAMPP, phpMyAdmin, Blender, FileZilla,
-Windows, Ubuntu, Linux Mint, Kali, Figma, Mermaid, Jira, Notion
+## Recent projects
 
-</details>
+### 📱 Apps
 
-## Selected projects
+- **[Shoto](https://apps.apple.com/us/app/shoto-ai-photo-picker/id6808456093)** · iOS
+  Hands-free AI photographer for your iPhone. Runs a photo session on its own and picks
+  the best shots with on-device analysis.
+  `Flutter` `On-device AI`
 
-- **Shoto** - AI-powered iPhone photographer that captures hands-free photo sessions
-  and picks the strongest shots using on-device analysis.
-  [App Store](https://apps.apple.com/us/app/shoto-ai-photo-picker/id6808456093)
+- **[Scala](https://apps.apple.com/us/app/scala-daily-health-score/id6790861004)** · iOS
+  Privacy-first health tracker. Turns supplements, nutrition, routine and health data
+  into one explainable daily score from 0 to 100.
+  `Flutter & Rust` `HealthKit`
 
-- **Scala** - Privacy-first health tracker that turns supplements, nutrition,
-  routine and health data into an explainable daily 0–100 score.
-  [App Store](https://apps.apple.com/us/app/scala-daily-health-score/id6790861004)
+### 🧩 Browser extensions
 
-- **ChatMind** – Local-first AI that mirrors your writing style from chat history.
-  [Repo](https://github.com/bakill3/chatmind)
+- **[Caveman Web](https://chromewebstore.google.com/detail/caveman-web/dgbfdhhijdadedocefkaogeobgmgdhaf)** · [Repo](https://github.com/bakill3/cavemen-web)
+  Makes ChatGPT, Claude, Gemini and other AI chats answer shorter, cutting token usage.
+  Fully local, no backend.
+  `JavaScript` `Manifest V3`
 
-- **Maze of Me** – Data-driven CLI game powered by local LLMs -
-  *featured by Meta for Developers*.
-  [Repo](https://github.com/bakill3/maze-of-me)
+- **[Anchorly](https://chromewebstore.google.com/detail/anchorly/gkidejbpflnmjbdkpmpfehchlamchhej)** · [Repo](https://github.com/bakill3/anchorly)
+  Highlight and save text on any webpage, then jump back to it later.
+  No accounts, no tracking.
+  `JavaScript` `Manifest V3`
 
-- **Anchorly** – Save anchors on any page; no accounts, no tracking.
-  [Repo](https://github.com/bakill3/anchorly) ·
-  [Chrome Web Store](https://chromewebstore.google.com/detail/anchorly/gkidejbpflnmjbdkpmpfehchlamchhej)
+### 🧠 Open source & Local LLM's
 
-- **Caveman Web** – Makes ChatGPT, Claude, Gemini and other AI chats answer shorter,
-  reducing token usage. Fully local, no backend.
-  [Repo](https://github.com/bakill3/cavemen-web) ·
-  [Chrome Web Store](https://chromewebstore.google.com/detail/caveman-web/dgbfdhhijdadedocefkaogeobgmgdhaf)
+- **[Maze of Me](https://github.com/bakill3/maze-of-me)** · ⭐ Featured by Meta for Developers
+  CLI game that builds a psychological maze from your own data, narrated by a local LLM.
+  `Python` `Llama`
 
-- **Tap&Go** – NFC reviews and analytics platform for local businesses.
-  [Site](https://tapgotech.com/)
+- **[ChatMind](https://github.com/bakill3/chatmind)**
+  Local-first AI that learns your writing style from chat history and drafts replies that sound like you.
+  `PHP` `llama.cpp`
