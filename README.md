@@ -3,7 +3,8 @@
 Full-stack engineer who ships products end to end: event-driven backends and cloud
 infrastructure, through to web, mobile and production releases.
 
-I've shipped products on iOS, Android, web and Chrome, one of them reaching **200k+ downloads**.
+I've shipped products on iOS, Android, web and Chrome, one of them reaching **200k+ downloads**,
+and three iOS apps built solo and live on the App Store.
 
 🌐 [Website](https://bakill3.github.io) ·
 [LinkedIn](https://www.linkedin.com/in/gabriel-brandao-2000-pt/) ·
@@ -13,13 +14,13 @@ I've shipped products on iOS, Android, web and Chrome, one of them reaching **20
 
 **Backend:** PHP (Symfony, Mezzio) · Node.js (Express) · Python · Rust · Event-driven architecture / CQRS · gRPC
 
-**Frontend & Mobile:** React · Flutter · Swift · Kotlin
+**Frontend & Mobile:** React · Flutter · Flame · Swift · Kotlin
 
 **Data:** PostgreSQL · MySQL/MariaDB · MongoDB · Redis · EventStoreDB · Supabase
 
 **Cloud & DevOps:** Docker · Kubernetes (AKS) · Helm · Terraform · Azure · AWS · GitHub Actions · Codemagic
 
-**AI:** local LLMs (llama.cpp, Ollama) · on-device analysis
+**AI:** local LLMs (llama.cpp, Ollama) · on-device analysis (Vision, Core ML)
 
 **Also:** Datadog · C/C++ · C# · Java
 
@@ -30,12 +31,17 @@ I've shipped products on iOS, Android, web and Chrome, one of them reaching **20
 - **[Shoto](https://apps.apple.com/us/app/shoto-ai-photo-picker/id6808456093)** · iOS
   Hands-free AI photographer for your iPhone. Runs a photo session on its own and picks
   the best shots with on-device analysis.
-  `Flutter` `On-device AI`
+  `Flutter` `Core ML` `On-device AI`
 
-- **[Scala](https://apps.apple.com/us/app/scala-daily-health-score/id6790861004)** · iOS
+- **[Scala](https://apps.apple.com/us/app/scala-daily-health-score/id6790861004)** · iOS + iPad
   Privacy-first health tracker. Turns supplements, nutrition, routine and health data
   into one explainable daily score from 0 to 100.
   `Flutter & Rust` `HealthKit`
+
+- **[Bloqiva](https://apps.apple.com/us/app/bloqiva-block-puzzle-game/id6823785390)** · iOS + iPad
+  Offline block puzzle with six modes and 100 levels. Every set of pieces is checked before
+  it's dealt, so you always get one that fits when one exists. No ads, no purchases, no data collected.
+  `Flutter` `Flame`
 
 ### 🧩 Browser extensions
 
@@ -49,7 +55,7 @@ I've shipped products on iOS, Android, web and Chrome, one of them reaching **20
   No accounts, no tracking.
   `JavaScript` `Manifest V3`
 
-### 🧠 Open source & Local LLM's
+### 🧠 Open source & local LLMs
 
 - **[Maze of Me](https://github.com/bakill3/maze-of-me)** · ⭐ Featured by Meta for Developers
   CLI game that builds a psychological maze from your own data, narrated by a local LLM.
