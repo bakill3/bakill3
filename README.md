@@ -57,9 +57,9 @@ and three iOS apps built solo and live on the App Store.
 
 ### 🧠 Open source & local LLMs
 
-- **[Maze of Me](https://github.com/bakill3/maze-of-me)** · ⭐ Featured by [Meta for Developers](https://www.reddit.com/r/learnmachinelearning/comments/1m9yl2p/built_a_cli_game_that_uses_your_googlespotify/)
-  CLI game that builds a psychological maze from your own data, narrated by a local LLM.
-  `Python` `Llama`
+- **[Maze of Me](https://github.com/bakill3/maze-of-me)** · ⭐ Praised by [Meta for Developers](https://www.reddit.com/r/learnmachinelearning/comments/1m9yl2p/built_a_cli_game_that_uses_your_googlespotify/)
+  Psychological horror game built from your own data, with a local LLM and local voices.
+  `Godot` `Python` `Ollama`
 
 - **[ChatMind](https://github.com/bakill3/chatmind)**
   Local-first AI that learns your writing style from chat history and drafts replies that sound like you.
