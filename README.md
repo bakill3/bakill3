@@ -20,11 +20,28 @@ and three iOS apps built solo and live on the App Store.
 
 **Cloud & DevOps:** Docker · Kubernetes (AKS) · Helm · Terraform · Azure · AWS · GitHub Actions · Codemagic
 
+**Security:** Applied cryptography · End-to-end encryption · WebAuthn · Key transparency
+
 **AI:** local LLMs (llama.cpp, Ollama) · on-device analysis (Vision, Core ML)
 
 **Also:** Datadog · C/C++ · C# · Java
 
 ## Recent projects
+
+### 🛠️ Open source & engineering
+
+- **[AMS](https://github.com/bakill3/AMS)**
+  Experimental end-to-end encrypted messaging system with verifiable atmospheric randomness,
+  Merkle-tree key transparency, passkey authentication and real-time communication.
+  `PHP` `libsodium` `Redis` `WebAuthn` `Docker`
+
+- **[Maze of Me](https://github.com/bakill3/maze-of-me)** · ⭐ Praised by [Meta for Developers](https://www.reddit.com/r/learnmachinelearning/comments/1m9yl2p/built_a_cli_game_that_uses_your_googlespotify/)
+  Psychological horror game built from your own data, with a local LLM and local voices.
+  `Godot` `Python` `Ollama`
+
+- **[ChatMind](https://github.com/bakill3/chatmind)**
+  Local-first AI that learns your writing style from chat history and drafts replies that sound like you.
+  `PHP` `llama.cpp`
 
 ### 📱 Apps
 
@@ -54,13 +71,3 @@ and three iOS apps built solo and live on the App Store.
   Highlight and save text on any webpage, then jump back to it later.
   No accounts, no tracking.
   `JavaScript` `Manifest V3`
-
-### 🧠 Open source & local LLMs
-
-- **[Maze of Me](https://github.com/bakill3/maze-of-me)** · ⭐ Praised by [Meta for Developers](https://www.reddit.com/r/learnmachinelearning/comments/1m9yl2p/built_a_cli_game_that_uses_your_googlespotify/)
-  Psychological horror game built from your own data, with a local LLM and local voices.
-  `Godot` `Python` `Ollama`
-
-- **[ChatMind](https://github.com/bakill3/chatmind)**
-  Local-first AI that learns your writing style from chat history and drafts replies that sound like you.
-  `PHP` `llama.cpp`
