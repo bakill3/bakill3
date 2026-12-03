@@ -30,18 +30,9 @@ and three iOS apps built solo and live on the App Store.
 
 ### 🛠️ Open source & engineering
 
-- **[AMS](https://github.com/bakill3/AMS)**
-  Experimental end-to-end encrypted messaging system with verifiable atmospheric randomness,
-  Merkle-tree key transparency, passkey authentication and real-time communication.
-  `PHP` `libsodium` `Redis` `WebAuthn` `Docker`
-
-- **[Maze of Me](https://github.com/bakill3/maze-of-me)** · ⭐ Praised by [Meta for Developers](https://www.reddit.com/r/learnmachinelearning/comments/1m9yl2p/built_a_cli_game_that_uses_your_googlespotify/)
-  Psychological horror game built from your own data, with a local LLM and local voices.
-  `Godot` `Python` `Ollama`
-
-- **[ChatMind](https://github.com/bakill3/chatmind)**
-  Local-first AI that learns your writing style from chat history and drafts replies that sound like you.
-  `PHP` `llama.cpp`
+- [**AMS**](https://github.com/bakill3/AMS) · Self-hosted, end-to-end encrypted messaging platform featuring hybrid post-quantum MLS, sealed sender, verifiable key transparency, auditable entropy and Tor support. `Rust` `WebAssembly` `PHP` `OpenMLS` `Redis` `Docker`
+- [**Maze of Me**](https://github.com/bakill3/maze-of-me) · ⭐ Praised by [Meta for Developers](https://www.reddit.com/r/learnmachinelearning/comments/1m9yl2p/built_a_cli_game_that_uses_your_googlespotify/) · Psychological horror game that transforms personal data into a personalised experience using local LLMs and voice synthesis. `Godot` `Python` `Ollama`
+- [**ChatMind**](https://github.com/bakill3/chatmind) · Local-first AI that learns your communication patterns from chat history and generates personalised replies in your own writing style. `PHP` `llama.cpp`
 
 ### 📱 Apps
 
